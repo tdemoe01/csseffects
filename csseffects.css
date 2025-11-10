@@ -1,0 +1,166 @@
+body{
+	background-color: #fff;
+	vertical-align: middle;
+	display: block;
+	margin: 1.5px;
+	padding: 2px;
+	width: 100%;
+}
+
+.flexy {
+    display: flex;
+    flex-direction: column;
+    flex-basis: 33.3%;
+    column-gap: 2px;
+    column-count: 1;
+    flex-wrap: wrap;
+    word-wrap: break-word;
+    align-content: space-around;
+    align-items: center;
+    justify-content: center;
+    flex-flow: row;
+    flex-shrink: 1;
+}
+
+.HR {
+	background-color: #99CCCC;
+	vertical-align: middle;
+	border: thick outset #FFFFCC;
+	height: 20px;
+	width: 90%;
+	margin: 2px auto;
+	background-position: center center;
+}
+
+.prettyText{
+	font-weight: bolder;
+	vertical-align: middle;
+	text-align: center;	
+	font-family: Geneva, Arial, Helvetica, sans-serif;
+	font-size: 24px;
+	display: block;
+	margin: auto;
+}
+
+#hrText{
+	color: #99CCCC;
+	text-shadow: 4px 4px 4px #FFFFFC;
+}
+
+#info{
+	color: #99CCCC;
+	text-shadow: 1px -1px 8px #FFFFCC;	
+}
+
+#divHolder {
+	background-color: #99CCCC;
+	border: thick outset #FFFFCC;
+	margin: auto;
+	padding: 15px;
+	min-height: 200px;
+	max-width: 85%;
+	overflow: auto;
+}
+
+.layout {
+	background-color: #99CCCC;
+	border: thick outset #FFFFCC;
+	width: 30%;
+	min-height: 200px;
+	clear: right;
+	float: left;
+	padding: 2px;
+	text-align: justified;
+}
+
+#photo {
+    background-image: url("rayman.png");/*creates a base background image that is enclosed within the size of the div element*/
+    background-size: contain;
+    width: 33.3%;
+    background-repeat: no-repeat;
+    padding: 5px;
+    background-position: center center;
+}
+
+#photo:hover{
+    background-image: url("raymanPunch.jpg"); /*swaps out the image with a new one when the origianl image is hovered over*/
+    background-size: contain;
+    width: 33.3%;
+    background-repeat: no-repeat;
+    padding: 5px;
+    background-position: center center;
+}
+
+#info a{
+	color: purple;
+	text-decoration: none;
+}
+
+#info a:hover{
+	color: white;
+	text-decoration: overline;
+}
+
+#info a:active{
+	color: yellow;
+}
+
+#info a:visited{
+	text-decoration: underline;
+	text-decoration-color: white;
+}
+
+/*Changes the first character in the paragraph to a colored cursive font with bold weight*/
+#firstChar p:first-letter {
+  color: rgba(251,150,18,1.00);
+  font-size: 2em;
+  font-weight: bold;
+  font-family: "Old English Text MT", Vivaldi, Monotype Corsiva, cursive
+  /*font-family: PerfectoCalligraphy, "SelfDeceptionRegular ALLWA" ,"TheScientist L3EyW";*/
+}
+
+#gameInfo{
+	color: white;
+	text-align: center;
+	padding: 2%;
+	margin: auto;
+}
+
+#elements {
+    margin: 0px auto;
+    width: 90%;
+}
+#hoverButton, #focusInput{
+    width: 60%;
+    padding: 2px;
+    min-width: 150px;
+}
+
+#blankButton {
+    background-color:darkgoldenrod;
+    color: white;
+    height: auto;
+    border-radius: 30px;
+    border: thick outset #FFFFCC;
+    margin-top: 10px;
+}
+
+#blankButton:before { /*What the text will say before any interaction with the custom button*/
+  content: "Interact With Me!";
+}
+#blankButton:hover:before { /*What the text will say when the mouse hovers over the custom button*/
+  content: "Have a wondeful day!";
+}
+
+#blankButton:active { /*button will show a large colored shadown when clicked, and text will have a lit shadow*/
+	text-shadow: 4px 4px 4px #FFFFFC;
+     box-shadow: 10px 10px 48px 25px rgba(224,37,37,0.24);  
+}
+
+#miscText:focus {/*Input background color will change briefly when mouse enters its box*/
+    background-color: royalblue;
+    transition-property: background-color;
+    transition-timing-function: ease-in-out;
+    transition-duration: .1s; 
+}
+
